@@ -9,13 +9,17 @@ El quién, el porqué y el cómo de un emulador de CHIP-8 para Android, en el co
 
 ## Motivación del proyecto
 
-Casi al mismo tiempo que surgieron las válvulas de vacío, pensadas para construir complejos circuitos que realizasen cálculos con una precisión y rapidez más allá del alcance humano, surgió, de manera lateral, otro propósito para las mismas. Jugar.
+Uno de las mayores hitos evolutivos para la civilización del Planeta Azul es, sin duda, la construcción de las primeras máquinas universales para el procesamiento de la información: ingenios imponentes de gran tonelaje construidos a partir de válvulas de vacío, diódos de cristal, relés, resistores y capacitores.
 
-Desde aquel mítico tres en raya programado por Alexander Shafto Douglas en 1952 [[ 1 ](http://thecartridge.net/articulo/cual-fue-realmente-el-primer-videojuego)] hasta -por poner un ejemplo de proyecto innovador- Nintendo Labo [[ 2 ](https://www.youtube.com/watch?v=P3Bd3HUMkyU)], la industria ha cambiado mucho. La imaginación sigue siendo la misma, pero los medios técnicos de antaño hacen a los videojuegos clásicos casos de estudio muy interesantes en cuanto a la interacción se refiere, por ser -como Labo-, pioneros en un terreno inexplorado.
+Pensadas para realizar cálculos con una rapidez y precisión más allá de la capacidad del ser humano, las secuencias de cálculos correctamente ordenadas podían resolver una infinidad de desafíos. Lo más asombroso de estas máquinas era su inagotable potencial para ser reprogramadas, pudiendo no solo transformarse para _computar_ nuevos problemas, sino también, con suficiente tiempo y memoria, emular cualquier otra en su interior [[ 1 ](https://en.wikipedia.org/wiki/Turing_machine_equivalents)].
+
+Casi al mismo tiempo que fue posible construilas, la humanidad comenzó a pensar en como utilizarlas con un propósito igualmente relacionado con los seres evolucionados que habitan el Planeta Azul. Jugar.
+
+Desde aquel mítico tres en raya programado por Alexander Shafto Douglas en 1952 [[ 2 ](http://thecartridge.net/articulo/cual-fue-realmente-el-primer-videojuego)] hasta -por poner un ejemplo de proyecto innovador- Nintendo Labo [[ 3 ](https://www.youtube.com/watch?v=P3Bd3HUMkyU)], la industria ha cambiado mucho. La imaginación sigue siendo la misma, pero los medios técnicos de antaño hacen a los videojuegos clásicos casos de estudio muy interesantes en cuanto a la interacción se refiere, por ser -como Labo-, pioneros en un terreno inexplorado.
 
 ¿Cómo manejaban esos videojuegos los comandos del jugador? ¿Cómo dibujaban en la pantalla gráficos? ¿Y el sonido? No disponemos del hardware de la época para estudiarlo de primera mano, pero podemos recrear su funcionamiento mediante software.
 
-CHIP-8 es un lenguaje de programación interpretado. Fue diseñado, a mediados de los años 70 [[ 3 ](https://en.wikipedia.org/wiki/CHIP-8)] [[ 4 ](https://archive.org/details/byte-magazine-1978-12)], para que programar y portar videojuegos entre plataformas fuese una tarea más sencilla, en los tiempos en los que cada máquina era un mundo. Desde entonces, ha saltado a cada plataforma hardware y software existente, incluidas algunas tan exóticas como Half-Life 2 [[ 5 ](https://www.geek.com/games/chip-8-emulator-running-in-half-life-2-1294979/)] (sí, un emulador de videojuegos programado con el engine de otro videojuego). El dicho podría ser:
+CHIP-8 es un lenguaje de programación interpretado. Fue diseñado, a mediados de los años 70 [[ 4 ](https://en.wikipedia.org/wiki/CHIP-8)] [[ 5 ](https://archive.org/details/byte-magazine-1978-12)], para que programar y portar videojuegos entre plataformas fuese una tarea más sencilla, en los tiempos en los que cada máquina era un mundo. Desde entonces, ha saltado a cada plataforma hardware y software existente, incluidas algunas tan exóticas como Half-Life 2 [[ 6 ](https://www.geek.com/games/chip-8-emulator-running-in-half-life-2-1294979/)] (sí, un emulador de videojuegos programado con el engine de otro videojuego). El dicho podría ser:
 
 > Si calienta silicio, emula CHIP-8.
 
@@ -33,7 +37,7 @@ La funcionalidad básica del emulador es ser capaz de ejecutar software programa
     * Carga de ROMs desde el sistema de ficheros de Android.
     * Listado de las ROMs abiertas recientemente.
 * Guardado y cargado de _snapshots_:
-    * Posibilidad de pausar el juego y volver más tarde a él, aun cuando la aplicación haya sido cerrada o el movil reiniciado.
+    * Posibilidad de pausar el juego y volver más tarde a él, aun cuando la aplicación haya sido cerrada o el móvil reiniciado.
 * Capturas de pantalla del juego.
     * Con la posibilidad de guardarlas o compartirlas.
 
@@ -60,12 +64,14 @@ El lenguaje de programación escogido es Kotlin. Es una apuesta por el futuro de
 
 ## Referencias
 
-[1] A. Guevara, "¿Cuál fue realmente el primer videojuego?", Thecartridge.net, 2018. [Online]. Disponible: http://thecartridge.net/articulo/cual-fue-realmente-el-primer-videojuego. [Accedido: 03-Mar-2018].
+[1] "Turing machine equivalents", Wikipedia, 2018. [Online]. Disponible: https://en.wikipedia.org/wiki/Turing_machine_equivalents. [Accedido: 03-Mar-2018].
 
-[2] "First Look at Nintendo Labo", YouTube, 2018. [Online]. Disponible: https://www.youtube.com/watch?v=P3Bd3HUMkyU. [Accedido: 03-Mar-2018].
+[2] A. Guevara, "¿Cuál fue realmente el primer videojuego?", Thecartridge.net, 2018. [Online]. Disponible: http://thecartridge.net/articulo/cual-fue-realmente-el-primer-videojuego. [Accedido: 03-Mar-2018].
 
-[3] "CHIP-8", Wikipedia, 2018. [Online]. Disponible: https://en.wikipedia.org/wiki/CHIP-8. [Accedido: 03- Mar- 2018].
+[3] "First Look at Nintendo Labo", YouTube, 2018. [Online]. Disponible: https://www.youtube.com/watch?v=P3Bd3HUMkyU. [Accedido: 03-Mar-2018].
 
-[4] "An Easy Programming System", Byte magazine, vol., pp. 108-122, 1978. [Online]. Disponible: https://archive.org/details/byte-magazine-1978-12 [Accedido: 03-Mar-2018].
+[4] "CHIP-8", Wikipedia, 2018. [Online]. Disponible: https://en.wikipedia.org/wiki/CHIP-8. [Accedido: 03- Mar- 2018].
 
-[5] "CHIP-8 emulator running in Half-Life 2", Geek.com. [Online]. Disponible: https://www.geek.com/games/chip-8-emulator-running-in-half-life-2-1294979/. [Accedido: 03-Mar-2018].
+[5] "An Easy Programming System", Byte magazine, vol., pp. 108-122, 1978. [Online]. Disponible: https://archive.org/details/byte-magazine-1978-12 [Accedido: 03-Mar-2018].
+
+[6] "CHIP-8 emulator running in Half-Life 2", Geek.com. [Online]. Disponible: https://www.geek.com/games/chip-8-emulator-running-in-half-life-2-1294979/. [Accedido: 03-Mar-2018].
