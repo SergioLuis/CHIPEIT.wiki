@@ -13,7 +13,7 @@ Uno de las mayores hitos evolutivos para la civilización del Planeta Azul es, s
 
 Pensadas para realizar cálculos con una rapidez y precisión más allá de la capacidad del ser humano, las secuencias de cálculos correctamente ordenadas podían resolver una infinidad de desafíos. Lo más asombroso de estas máquinas era su inagotable potencial para ser reprogramadas, pudiendo no solo transformarse para _computar_ nuevos problemas, sino también, con suficiente tiempo y memoria, emular cualquier otra en su interior [[ 1 ](https://en.wikipedia.org/wiki/Turing_machine_equivalents)].
 
-Casi al mismo tiempo que fue posible construilas, la humanidad comenzó a pensar en como utilizarlas con un propósito igualmente relacionado con los seres evolucionados que habitan el Planeta Azul. Jugar.
+Casi al mismo tiempo que fue posible construirlas, la humanidad comenzó a pensar en como utilizarlas con un propósito igualmente relacionado con los seres evolucionados que habitan el Planeta Azul. Jugar.
 
 Desde aquel mítico tres en raya programado por Alexander Shafto Douglas en 1952 [[ 2 ](http://thecartridge.net/articulo/cual-fue-realmente-el-primer-videojuego)] hasta -por poner un ejemplo de proyecto innovador- Nintendo Labo [[ 3 ](https://www.youtube.com/watch?v=P3Bd3HUMkyU)], la industria ha cambiado mucho. La imaginación sigue siendo la misma, pero los medios técnicos de antaño hacen a los videojuegos clásicos casos de estudio muy interesantes en cuanto a la interacción se refiere, por ser -como Labo-, pioneros en un terreno inexplorado.
 
