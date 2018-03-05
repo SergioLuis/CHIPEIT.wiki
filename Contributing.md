@@ -16,7 +16,7 @@ Spanish is acceptable only under the following circumstances:
 * You don't know how to properly express yourself in English, and you fear that trying to do so could lead to fatal misunderstandings.
     * But remember that a broken English is better than no English at all.
 
-## Branching and committing
+## Branches, commits, and pull requests
 
 This repository follows the Gitflow workflow proposed by Vincent Driessen at nvie [[2](http://nvie.com/posts/a-successful-git-branching-model/)]. The TL;DR is this:
 
@@ -29,14 +29,6 @@ We have two long-lived branches: `master` and `develop`. The other branches will
 
 The name of the branch will start with a prefix to identify what kind of branch are we working on (`feature-`, `task-`, and `fix-`) followed by the identifier of the related issue on GitHub (for example: `feature-001`).
 
-### Pull requests
-
-The branch `master` only receives new commits through a pull-request from ``develop`. The branch `develop` only receives new commits through a pull-request from task, feature, or fix branch.
-
-A pull-request is approved, and then merged, by the assigned reviewer. The assigned reviewer is always different from the developer.
-
-Once a branch is merged into `develop`, that branch **is not deleted**. Among other benefits, branches are used for traceability, so deleting a branch means deleting traceability. Deleting branches is a bad practice. Because branches are no more than lightweight references, Git can manage thousands of them without taking a hit in performance. If your desktop client can't deal with a few branches, that's your client's problem, not Git's problem.
-
 ### Commits
 
 Commits should include as little changes as possible. The rule of thumb is, _if you can't explain what you did in less than a sentence, you should split that commit into multiple commits_. Don't be afraid of having long branches with lots of commits: you are not billed per each one.
@@ -44,6 +36,14 @@ Commits should include as little changes as possible. The rule of thumb is, _if 
 The commit message should start with a short sentence explaining **what** you did in that commit (50 characters or less) [[3](https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message/)], and, if necessary, a message as long as you need (but concise!) to explain **why** you did it. If you wrote the changes that will go into a commit along with a peer, remember that you can use GitHub's co-authoring feature [[4](https://help.github.com/articles/creating-a-commit-with-multiple-authors/)].
 
 If you use the command line, you should **NEVER** use the `-m <msg>` / `--message=<msg>` flags while committing changes [[3](https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message/)]. If you use VIM to write the message, you will know exactly how long each line is, and what will and will not be correctly displayed when the commit is browsed online.
+
+### Pull requests
+
+The branch `master` only receives new commits through a pull-request from ``develop`. The branch `develop` only receives new commits through a pull-request from task, feature, or fix branch.
+
+A pull-request is approved, and then merged, by the assigned reviewer. The assigned reviewer is always different from the developer.
+
+Once a branch is merged into `develop`, that branch **is not deleted**. Among other benefits, branches are used for traceability, so deleting a branch means deleting traceability. Deleting branches is a bad practice. Because branches are no more than lightweight references, Git can manage thousands of them without taking a hit in performance. If your desktop client can't deal with a few branches, that's your client's problem, not Git's problem.
 
 ## Coding conventions
 
