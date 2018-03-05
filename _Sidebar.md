@@ -11,6 +11,7 @@
 * Building and executing
 * [**Contributing**](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing)
     * [Language](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#language)
+    * [The Wiki](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#the-wiki)
     * [Branches, commits, and pull requests](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#branches-commits-and-pull-requests)
     * [Coding conventions](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#coding-conventions)
     * [Additional resources](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#additional-resources)
