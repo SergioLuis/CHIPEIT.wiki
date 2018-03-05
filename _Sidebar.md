@@ -9,6 +9,10 @@
     * [Requisitos técnicos](https://github.com/SergioLuis/CHIPEIT/wiki/CHIPEIT-%7C-Un-emulador-de-CHIP-8-para-Android#requisitos-t%C3%A9cnicos)
     * [Referencias](https://github.com/SergioLuis/CHIPEIT/wiki/CHIPEIT-%7C-Un-emulador-de-CHIP-8-para-Android#referencias)
 * Building and executing
-* [Contributing](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing)
+* [**Contributing**](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing)
+    * [Language](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#language)
+    * [Branching and committing](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#branching-and-committing)
+    * [Coding conventions](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#coding-conventions)
+    * [Additional resources](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#additional-resources)
 * Credits
 * License
