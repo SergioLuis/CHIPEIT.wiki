@@ -16,9 +16,21 @@ Spanish is acceptable only under the following circumstances:
 * You don't know how to properly express yourself in English, and you fear that trying to do so could lead to fatal misunderstandings.
     * But remember that a broken English is better than no English at all.
 
+## The Wiki
+
+Each time you contribute to the Wiki, please update the sidebar.
+
+* If you added a document, add it to the sidebar.
+* If you edited a document, update the sidebar.
+* If you removed a document, remove it from the sidebar.
+
+The sidebar must reflect the document title and its first-level sections. This is, the `h2` titles. A documents must not contain h1 titles.
+
+If you need to add links to the document, you must use the IEEE citation style [[2](https://ieee-dataport.org/sites/default/files/analysis/27/IEEE%20Citation%20Guidelines.pdf)]. Take this Wiki as an example.
+
 ## Branches, commits, and pull requests
 
-This repository follows the Gitflow workflow proposed by Vincent Driessen at nvie [[2](http://nvie.com/posts/a-successful-git-branching-model/)]. The TL;DR is this:
+This repository follows the Gitflow workflow proposed by Vincent Driessen at nvie [[3](http://nvie.com/posts/a-successful-git-branching-model/)]. The TL;DR is this:
 
 ### Branches
 
@@ -33,9 +45,9 @@ The name of the branch will start with a prefix to identify what kind of branch 
 
 Commits should include as little changes as possible. The rule of thumb is, _if you can't explain what you did in less than a sentence, you should split that commit into multiple commits_. Don't be afraid of having long branches with lots of commits: you are not billed per each one.
 
-The commit message should start with a short sentence explaining **what** you did in that commit (50 characters or less) [[3](https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message/)], and, if necessary, a message as long as you need (but concise!) to explain **why** you did it. If you wrote the changes that will go into a commit along with a peer, remember that you can use GitHub's co-authoring feature [[4](https://help.github.com/articles/creating-a-commit-with-multiple-authors/)].
+The commit message should start with a short sentence explaining **what** you did in that commit (50 characters or less) [[4](https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message/)], and, if necessary, a message as long as you need (but concise!) to explain **why** you did it. If you wrote the changes that will go into a commit along with a peer, remember that you can use GitHub's co-authoring feature [[5](https://help.github.com/articles/creating-a-commit-with-multiple-authors/)].
 
-If you use the command line, you should **NEVER** use the `-m <msg>` / `--message=<msg>` flags while committing changes [[3](https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message/)]. If you use VIM to write the message, you will know exactly how long each line is, and what will and will not be correctly displayed when the commit is browsed online.
+If you use the command line, you should **NEVER** use the `-m <msg>` / `--message=<msg>` flags while committing changes [[4](https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message/)]. If you use VIM to write the message, you will know exactly how long each line is, and what will and will not be correctly displayed when the commit is browsed online.
 
 ### Pull requests
 
@@ -49,8 +61,8 @@ Once a branch is merged into `develop`, that branch **is not deleted**. Among ot
 
 Depending on the language you are programming at each moment, you should stick to one of the following coding conventions:
 
-* Kotlin coding conventions [[5](https://kotlinlang.org/docs/reference/coding-conventions.html)]
-* Google Java Style Guide [[6](https://google.github.io/styleguide/javaguide.html)]
+* Kotlin coding conventions [[6](https://kotlinlang.org/docs/reference/coding-conventions.html)]
+* Google Java Style Guide [[7](https://google.github.io/styleguide/javaguide.html)]
 
 But you can sometimes break the rules and don't follow the guidelines (if you have a good reason to do so).
 
@@ -58,12 +70,14 @@ But you can sometimes break the rules and don't follow the guidelines (if you ha
 
 [1] Mandl, J. _"Why are all programming languages in English?"_ (2016) - Medium [Online]. Available at: https://medium.com/@jennymandl/why-are-all-programming-languages-in-english-12b1312bada4 [Accessed: 05-Mar-2018]
 
-[2] Driessen, V. _"A successfull Git branching model"_ (2010) - nvie [Online]. Available at: http://nvie.com/posts/a-successful-git-branching-model/ [Accessed: 05-Mar-2018]
+[2] _"How to Cite References: IEEE Documentation Style"_ - IEEE [Online]. Available at: https://ieee-dataport.org/sites/default/files/analysis/27/IEEE%20Citation%20Guidelines.pdf [Accessed: 05-Mar-2018]
 
-[3] Thompson, C. _"5 Useful Tips For A Better Commit Message"_ (2015) - Giant Robots Smashing Into Other Giant Robots [Online]. Available at: https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message/ [Accessed: 05-Mar-2018]
+[3] Driessen, V. _"A successfull Git branching model"_ (2010) - nvie [Online]. Available at: http://nvie.com/posts/a-successful-git-branching-model/ [Accessed: 05-Mar-2018]
 
-[4] _"Creating a commit with multiple authors"_ (2018) - GitHub Help [Online]. Available at: https://help.github.com/articles/creating-a-commit-with-multiple-authors/ [Accessed: 05-Mar-2018]
+[4] Thompson, C. _"5 Useful Tips For A Better Commit Message"_ (2015) - Giant Robots Smashing Into Other Giant Robots [Online]. Available at: https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message/ [Accessed: 05-Mar-2018]
 
-[5] _"Coding Conventions"_ - Kotlin [Online]. Available at: https://kotlinlang.org/docs/reference/coding-conventions.html [Accessed: 05-Mar-2018]
+[5] _"Creating a commit with multiple authors"_ (2018) - GitHub Help [Online]. Available at: https://help.github.com/articles/creating-a-commit-with-multiple-authors/ [Accessed: 05-Mar-2018]
 
-[6] _"Google Java Style Guide"_ - Google Style Guides [Online]. Available at: https://google.github.io/styleguide/javaguide.html [Accessed: 05-Mar-2018]
+[6] _"Coding Conventions"_ - Kotlin [Online]. Available at: https://kotlinlang.org/docs/reference/coding-conventions.html [Accessed: 05-Mar-2018]
+
+[7] _"Google Java Style Guide"_ - Google Style Guides [Online]. Available at: https://google.github.io/styleguide/javaguide.html [Accessed: 05-Mar-2018]
