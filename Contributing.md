@@ -57,7 +57,7 @@ A pull-request is approved, and then merged, by the assigned reviewer. The assig
 
 ### Merges
 
-When a branch is merged back, fast-forwarding **must** be disabled (--no-ff). The commit message should be (at least) populated with the log one-line descriptions of the merged commits (--log).
+When a branch is merged back, fast-forwarding **must** be disabled (`--no-ff`). The commit message should be (at least) populated with the log one-line descriptions of the merged commits (`--log`).
 
 Once a branch is merged into `develop`, that branch **is not deleted**. Among other benefits, branches are used for traceability, so deleting a branch means deleting traceability. Deleting branches is a bad practice. Because branches are no more than lightweight references, Git can manage thousands of them without taking a hit in performance. If your desktop client can't deal with a few branches, that's your client's problem, not Git's problem.
 
