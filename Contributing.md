@@ -39,7 +39,7 @@ If you use the command line, you should **NEVER** use the `-m <msg>` / `--messag
 
 ### Pull requests
 
-The branch `master` only receives new commits through a pull-request from ``develop`. The branch `develop` only receives new commits through a pull-request from task, feature, or fix branch.
+The branch `master` only receives new commits through a pull-request from `develop`. The branch `develop` only receives new commits through a pull-request from `task-ABC`, `feature-ABC`, or `fix-ABC` branches.
 
 A pull-request is approved, and then merged, by the assigned reviewer. The assigned reviewer is always different from the developer.
 
@@ -52,7 +52,7 @@ Depending on the language you are programming at each moment, you should stick t
 * Kotlin coding conventions [[5](https://kotlinlang.org/docs/reference/coding-conventions.html)]
 * Google Java Style Guide [[6](https://google.github.io/styleguide/javaguide.html)]
 
-But, as always, those are conventions, and you can sometimes break the rules (if you have a good reason to do so).
+But you can sometimes break the rules and don't follow the guidelines (if you have a good reason to do so).
 
 ## Additional resources
 
