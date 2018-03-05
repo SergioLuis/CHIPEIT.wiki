@@ -39,7 +39,7 @@ We have two long-lived branches: `master` and `develop`. The other branches will
 * A task is something that will not be directly enjoyed by the user. For example, _implement the load instruction_.
 * A feature is something that will be directly enjoyed by the user. For example, _implement quick save and restore_.
 
-The name of the branch will start with a prefix to identify what kind of branch are we working on (`feature-`, `task-`, and `fix-`) followed by the identifier of the related issue on GitHub (for example: `feature-001`).
+The name of the branch will start with a prefix to identify what kind of branch we are working on (`feature/`, `task/`, and `fix/`) followed by the identifier of the related issue on GitHub (for example: `feature/001`).
 
 ### Commits
 
@@ -51,9 +51,13 @@ If you use the command line, you should **NEVER** use the `-m <msg>` / `--messag
 
 ### Pull requests
 
-The branch `master` only receives new commits through a pull-request from `develop`. The branch `develop` only receives new commits through a pull-request from `task-ABC`, `feature-ABC`, or `fix-ABC` branches.
+The branch `master` only receives new commits through a pull-request from `develop`. The branch `develop` only receives new commits through a pull-request from `task/ABC`, `feature/ABC`, or `fix/ABC` branches.
 
 A pull-request is approved, and then merged, by the assigned reviewer. The assigned reviewer is always different from the developer.
+
+### Merges
+
+When a branch is merged back, fast-forwarding **must** be disabled (--no-ff). The commit message should be (at least) populated with the log one-line descriptions of the merged commits (--log).
 
 Once a branch is merged into `develop`, that branch **is not deleted**. Among other benefits, branches are used for traceability, so deleting a branch means deleting traceability. Deleting branches is a bad practice. Because branches are no more than lightweight references, Git can manage thousands of them without taking a hit in performance. If your desktop client can't deal with a few branches, that's your client's problem, not Git's problem.
 
