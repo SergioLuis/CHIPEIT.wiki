@@ -70,6 +70,18 @@ Depending on the language you are programming at each moment, you should stick t
 
 But you can sometimes break the rules and don't follow the guidelines (if you have a good reason to do so).
 
+## Commentaries
+
+By default, if the code have commentaries, that pull request will be rejected. Code **must** be self-explanatory, and every comment is a failure in that endeavor. Two exceptions apply to this policy.
+
+The first one is **documentation commentaries**, as cannot be avoided (and their purpose is totally different, so the code must remain self-explanatory).
+
+The second one are necessary commentaries, which may be a myth like bigfoots (but in any case they are like bigfoots, because it's pretty clear that they are really difficult to sight).
+
+When a programmer thinks a commentary is necessary, will be probably his fault for being wrong. He just thought how to write self-explanatory code six times (instead seven as he should). But for the sake of fiction, assuming he has done it, he **must** justify it to convince the reviewer.
+
+That kind of unicorn should describe "why" that code was written, no "what", no "how it works".
+
 ## Additional resources
 
 [1] Mandl, J. _"Why are all programming languages in English?"_ (2016) - Medium [Online]. Available at: https://medium.com/@jennymandl/why-are-all-programming-languages-in-english-12b1312bada4 [Accessed: 05-Mar-2018]
