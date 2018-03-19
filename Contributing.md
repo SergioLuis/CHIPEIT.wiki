@@ -78,7 +78,7 @@ The first one is **documentation comments**, as cannot be avoided (and their pur
 
 The second one are necessary comments, which may be a myth like bigfoots (but in any case they are like bigfoots, because it's pretty clear that they are really difficult to spot).
 
-When a programmer thinks a comments is necessary, will be probably his fault for being wrong. He just thought how to write self-explanatory code six times (instead of seven as he should). But for the sake of fiction, assuming he has done the job, he **must** justify it to convince the reviewer.
+When a programmer thinks a comment is necessary, will be probably his fault for being wrong. He just thought how to write self-explanatory code six times (instead of seven as he should). But for the sake of fiction, assuming he has done the job, he **must** justify it to convince the reviewer.
 
 Such unicorn should describe "why" that code was written, no "what", no "how it works".
 
