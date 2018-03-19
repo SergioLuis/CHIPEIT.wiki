@@ -70,15 +70,15 @@ Depending on the language you are programming at each moment, you should stick t
 
 But you can sometimes break the rules and don't follow the guidelines (if you have a good reason to do so).
 
-## Commentaries
+## Comments
 
-If the code have commentaries, that pull request will be rejected by default. Code **must** be self-explanatory, and every comment is a failure in that endeavor. Two exceptions apply to this policy.
+If the code have comments, that pull request will be rejected by default. Code **must** be self-explanatory, and every comment is a failure in that endeavor. Two exceptions apply to this policy.
 
-The first one is **documentation commentaries**, as cannot be avoided (and their purpose is totally different, so the code must remain self-explanatory).
+The first one is **documentation comments**, as cannot be avoided (and their purpose is totally different, so the code must remain self-explanatory).
 
-The second one are necessary commentaries, which may be a myth like bigfoots (but in any case they are like bigfoots, because it's pretty clear that they are really difficult to spot).
+The second one are necessary comments, which may be a myth like bigfoots (but in any case they are like bigfoots, because it's pretty clear that they are really difficult to spot).
 
-When a programmer thinks a commentary is necessary, will be probably his fault for being wrong. He just thought how to write self-explanatory code six times (instead of seven as he should). But for the sake of fiction, assuming he has done the job, he **must** justify it to convince the reviewer.
+When a programmer thinks a comments is necessary, will be probably his fault for being wrong. He just thought how to write self-explanatory code six times (instead of seven as he should). But for the sake of fiction, assuming he has done the job, he **must** justify it to convince the reviewer.
 
 Such unicorn should describe "why" that code was written, no "what", no "how it works".
 
