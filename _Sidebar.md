@@ -11,7 +11,9 @@
 * [**CHIP-8 Technical Reference**](https://github.com/SergioLuis/CHIPEIT/wiki/CHIP-8-Technical-Reference)
     * [Hardware](https://github.com/SergioLuis/CHIPEIT/wiki/CHIP-8-Technical-Reference#hardware)
     * [Instruction set](https://github.com/SergioLuis/CHIPEIT/wiki/CHIP-8-Technical-Reference#instruction-set)
-* Building and executing
+* [**Building and executing**](https://github.com/SergioLuis/CHIPEIT/wiki/Building-and-executing)
+    * [Building](https://github.com/SergioLuis/CHIPEIT/wiki/Building-and-executing#building)
+    * [Executing](https://github.com/SergioLuis/CHIPEIT/wiki/Building-and-executing#executing)
 * [**Contributing**](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing)
     * [Language](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#language)
     * [The Wiki](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#the-wiki)
