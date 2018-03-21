@@ -21,5 +21,5 @@
     * [Coding conventions](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#coding-conventions)
     * [Comments](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#comments)
     * [Additional resources](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#additional-resources)
-* Credits
-* License
+* [Credits](https://github.com/SergioLuis/CHIPEIT/wiki/Credits)
+* [License](https://github.com/SergioLuis/CHIPEIT/wiki/License)
