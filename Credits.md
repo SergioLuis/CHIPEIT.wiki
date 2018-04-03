@@ -1,4 +1,4 @@
-Our team is a group of colleagues from the Complutense University of Madrid.
+Our team is a group of colleagues from the Complutense University of Madrid
 each one of us is very interested in computer science and has some experience in different areas of this,
 as software engineering, systems engineering or videogames.
 
@@ -12,8 +12,10 @@ He's a graduated student in Systems Engineering by the Complutense University of
 
 * **Mikel Cazorla Pérez**
 
-He's a graduated student in Systems Engineering by the University of Alcalá. His main interests are focused on videogames,
-Development of operating systems and user interfaces. His bachelor thesis was about the development of a general-purpose file system for the user's environment, which runs on UNIX-based systems.
+He's a graduated student in Computer Engineering by the University of Alcalá.
+His main interests are focused on videogames, development of operating systems and user interfaces.
+His bachelor thesis was about the development of a general-purpose file system
+which runs on user space of Unix-like systems.
 
 * **Jhonny Vargas Paredes**
 
