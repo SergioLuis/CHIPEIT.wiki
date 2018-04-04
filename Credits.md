@@ -26,7 +26,7 @@ Personal sites:
 
 [Linkedin](https://www.linkedin.com/in/jhonny-vargas-b742aa76/)
 
-[Bachelor thesis](http://eprints.ucm.es/39844/)
+[Bachelor thesis]
 
 * **Sergio Luis Para**
 
