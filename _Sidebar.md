@@ -19,7 +19,7 @@
     * [The Wiki](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#the-wiki)
     * [Branches, commits, and pull requests](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#branches-commits-and-pull-requests)
     * [Coding conventions](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#coding-conventions)
-        * [Bitwise operations](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#bitwise-operations)
+        * [Bitwise operators](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#bitwise-operators)
         * [Shift operations](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#shift-operations)
         * [Decoding](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#decoding)
     * [Comments](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#comments)
