@@ -70,6 +70,69 @@ Depending on the language you are programming at each moment, you should stick t
 
 But you can sometimes break the rules and don't follow the guidelines (if you have a good reason to do so).
 
+The rest are specific coding conventions.
+To reach agreement on some of them,
+we had a heated argument that lasted approximately four hours.
+It was such an extensive discussion that was necessary a break halfway.
+
+Deviating from these will cause a passionate flame war. Please don't.
+
+### Bitwise operators
+
+Kotlin has no such thing (Ha!).
+
+It allows implementing [infix functions](https://kotlinlang.org/docs/reference/functions.html#infix-notation),
+which have a lower precedence order than arithmetic operators, type casts and the `rangeTo` operator.
+
+For example, `and`, `or`, `shr` and `shl` are built-in infix operations, and this code:
+
+`0x1C3D50DA shr 3 * 4 and 0xFFF`
+
+Is the same as:
+
+`0x1C3D50DA.shr(3 * 4).and(0xFFF)`
+
+But NOT the same as:
+
+`(0x1C3D50DA.shr(3) * 4).and(0xFFF)`
+
+The rule is: don't use parentheses at all. Kotlin is like that for a good reason.
+
+#### Shift operations
+
+Do not directly pass multiplication results by parameter:
+for clarity, write the complete expression (for example, a quantity multiplied by a size) instead.
+Like this:
+
+`0xF000 shr 3 * 4`
+
+DON'T use something like this:
+
+`0xF000 shr 12`
+
+#### Decoding
+
+If you need to extract some bits previously encoded inside a number,
+use the shift operation before the `and` operation, like this:
+
+```
+var encoded = 0xA12B
+
+var one = encoded shr 2 * 4 and 0xF
+var two = encoded shr 1 * 4 and 0xF
+println("$one and $two") // prints "1 and 2"
+```
+
+But NOT like this (note how the information is duplicated):
+
+```
+var encoded = 0xA12B
+
+var one = encoded and 0xF00 shr 2 * 4
+var two = encoded and 0x0F0 shr 1 * 4
+println("$one and $two") // prints "1 and 2"
+```
+
 ## Comments
 
 If the code have comments, that pull request will be rejected by default. Code **must** be self-explanatory, and every comment is a failure in that endeavor. Two exceptions apply to this policy.
