@@ -12,7 +12,7 @@ He's a graduated student in Systems Engineering by the Complutense University of
 
 * **Mikel Cazorla Pérez**
 
-He's a graduated student in Computer Engineering by the University of Alcalá.
+He's a graduated student in Computer Engineering by the University of Alcalá de Henares.
 His main interests are focused on videogames, development of operating systems and user interfaces.
 His bachelor thesis was about the development of a general-purpose file system
 which runs on user space of Unix-like systems.
