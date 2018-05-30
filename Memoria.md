@@ -62,3 +62,31 @@ Se refieren a _quirks_ (excentricidades) necesarias para el funcionamiento de al
 Dentro del juego, en la parte superior se verá la escena y en la parte inferior de la pantalla aparece un teclado matricial de 4x4 con el que manejar el juego e interactuar con él. Cada _ROM_ tiene asignadas las funciones necesarias para su uso a unas teclas, éstas deberán ser accionadas por el jugador de forma certera para completar la partida.
 
 En cualquier momento se pueden utilizar los controles de la barra de navegación de Android para volver a la ventana anterior o salir de la aplicación. Pulsando la tecla de cambiar de aplicación, o si otra aplicación irrumpe en primer plano, la partida del juego quedará pausada.
+
+# Objetivos
+
+## Objetivos generales
+
+La idea de crear un emulador de CHIP-8 surgió del propósito de **aprender a diseñar e implementar emuladores**, sujeto a las restricciones de tiempo del curso. Bajo la premisa de salir de la zona de confort, se escogió el **lenguaje de programación Kotlin** ya que ninguno de los miembros del grupo lo había usado jamás.
+
+Estos fueron desde el principio los elementos motivadores, y principales objetivos. Aunque puedan parecer abstractos, han quedado reflejados tanto en la wiki como en el repositorio de código.
+
+En primer lugar, porque la aplicación existe más allá de esta memoria. Al ser libre y estar en un repositorio público, puede descargarse y comprobarse su grado de compleción, algo imposible si no se hubiese cumplido con las competencias descritas.
+
+En segundo lugar, porque tras aprender las primeras construcciones del lenguaje y comenzar a crear código propio, de cuando en cuando surgía una necesidad particular, ocurría algún comportamiento inesperado, o se producía una discusión cuyas conclusiones acababan documentadas en la sección de [convenciones de código](https://github.com/SergioLuis/CHIPEIT/wiki/Contributing#coding-conventions) de la wiki. También prueba que el estilo evolucionó durante el proceso.
+
+En tercer lugar, porque con las sucesivas iteraciones se mejoró poco a poco la arquitectura del programa. La historia de las ramas puede atestiguar esos cambios, lo que sirve de indicador de las mejoras de los procesos mentales. La virtud de completar un emulador desde cero reside en proporcionar una visión de conjunto de su funcionamiento.
+
+## Objetivos de CHIPEIT
+
+El primer objetivo era lograr **reproducir las “ROMs”** (o _imágenes_), que contienen código máquina para la plataforma CHIP-8. Esto requería algo más que emular los componentes internos: también proporcionar a los jugadores unos medios de interacción.
+
+Los jugadores pueden _ver_ a través de una pantalla de 64 por 32 píxeles.
+Los jugadores pueden _escuchar_ un zumbador capaz de emitir un único tono.
+Los jugadores pueden _tocar_ el juego gracias a un teclado matricial de 4x4.
+
+Es de suponer que el dispositivo que ejecuta el emulador no tenga en realidad ni uno solo de esos elementos, así que el segundo objetivo era crear la **implementación del cliente para Android**, que tiene un doble propósito.
+
+Primero, el “core” está aislado de los detalles de cada plataforma, de modo que debe comunicarse (y completarse) con el cliente para acceder a sus recursos. Además, disponer de un cliente era necesario para poder probar su correcto funcionamiento.
+
+Segundo, el cliente convierte al emulador en una aplicación estándar de Android con sus comodidades y modismos, lo que permite a los jugadores (y a los desarrolladores) interactuar con el emulador de la manera que conocen y les resulta intuitiva.
