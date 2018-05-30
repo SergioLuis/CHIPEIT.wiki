@@ -29,3 +29,36 @@ Un “core” independiente de plataforma llamado ‘**chipeitlib**’ que imple
 Una aplicación Android basada en _chipeitlib_.
 A lo largo del proyecto se ha mantenido el core separado con el fin de que se puedan escribir nuevas implementaciones para diversas plataformas, mientras que en la aplicación los esfuerzos se han centrado en hacerla escalable a la vez que agradable y llamativa para los jugadores, tanto en su funcionamiento como en su estética (de marcado corte retro).
 Como proyecto de software libre, además pretende ser útil para otros que tengan interés en aprovechar el código o se puedan beneficiar de los conocimientos adquiridos. Para facilitar este cometido (y el propio desarrollo) se han construido las páginas de la wiki, escritas en inglés en el empeño de comunicarse con el mayor número de personas posible.
+
+# Instrucciones de uso
+## Instalación
+
+Para Android 7.0 Nougat y versiones anteriores:
+1. Activar la instalación de aplicaciones de “orígenes desconocidos” en Ajustes → Seguridad → Administración de dispositivos
+1. Acceder a https://github.com/SergioLuis/CHIPEIT/releases/tag/DEMO-0.1
+1. Descargar el APK y abrirlo. Seguir los pasos para su instalación.
+
+Para Android 8.0 Oreo y versiones posteriores:
+1. Activar la instalación de aplicaciones desconocidas en Ajustes → Apps y notificaciones → Acceso especial a apps → Instalar apps desconocidas → Chrome/Firefox/WebBrowser… → Permitido
+1. Acceder a https://github.com/SergioLuis/CHIPEIT/releases/tag/DEMO-0.1
+1. Descargar el APK y abrirlo. Seguir los pasos para su instalación.
+
+## Compilación y construcción
+
+Si fuese necesario, las instrucciones han sido redactadas en la wiki del projecto: [https://github.com/SergioLuis/CHIPEIT/wiki/Building-and-executing](https://github.com/SergioLuis/CHIPEIT/wiki/Building-and-executing)
+
+## Ejecución
+
+Al abrir la aplicación, lo primero que se encuentra el jugador es una lista de _ROMs_ cargadas que corresponden a distintos juegos de CHIP-8 disponibles para ser emulados.
+
+Pulsando sobre uno de los juegos aparecerá un menú con un botón de reproducción y dos “checkboxes” con opciones de ejecución que son necesarias para algunas _ROMs_.
+
+Estas opciones son:
+* Enable CPU load/store quirk.
+* Enable CPU shift quirk.
+
+Se refieren a _quirks_ (excentricidades) necesarias para el funcionamiento de algunos juegos. El motivo se explica en una sección más adelante.
+
+Dentro del juego, en la parte superior se verá la escena y en la parte inferior de la pantalla aparece un teclado matricial de 4x4 con el que manejar el juego e interactuar con él. Cada _ROM_ tiene asignadas las funciones necesarias para su uso a unas teclas, éstas deberán ser accionadas por el jugador de forma certera para completar la partida.
+
+En cualquier momento se pueden utilizar los controles de la barra de navegación de Android para volver a la ventana anterior o salir de la aplicación. Pulsando la tecla de cambiar de aplicación, o si otra aplicación irrumpe en primer plano, la partida del juego quedará pausada.
