@@ -90,3 +90,19 @@ Es de suponer que el dispositivo que ejecuta el emulador no tenga en realidad ni
 Primero, el “core” está aislado de los detalles de cada plataforma, de modo que debe comunicarse (y completarse) con el cliente para acceder a sus recursos. Además, disponer de un cliente era necesario para poder probar su correcto funcionamiento.
 
 Segundo, el cliente convierte al emulador en una aplicación estándar de Android con sus comodidades y modismos, lo que permite a los jugadores (y a los desarrolladores) interactuar con el emulador de la manera que conocen y les resulta intuitiva.
+
+# Logros
+
+El principal logro ha sido conseguir un emulador funcional de CHIP-8 para Android, que promete horas de diversión.
+
+El proyecto ha sido documentado profusamente a través de la wiki, y gracias al sistema de control de versiones ha quedado huella del trabajo realizado, permitiendo a la comunidad disfrutarlo y aprender de él. Se le ha dado importancia a este aspecto bajo el convencimiento de que es fundamental para que CHIPEIT prospere más allá de la primera versión hacer que trabajar en él sea tan fácil y productivo como sea posible.
+
+Se ha implementado una versión preliminar de la interfaz de usuario, y hay diseños de la versión definitiva que dan soporte a las características “deseables” previstas que no han sido incluidas por el momento.
+
+Otra mejora efectuada con respecto a los objetivos iniciales fue la reproducción fidedigna del comportamiento del teclado del COSMAC VIP, una de las computadoras donde funcionaba originalmente CHIP-8 y creada también por Joseph Weisbecker.
+
+Además, el proyecto se ha logrado gestionar de forma eficiente gracias a una férrea metodología de grupo y al reparto de tareas. Es destacable en este sentido que el desarrollo del “core” de emulación se ha efectuado “a ciegas”,  ya que la aplicación se empezó a construir después.
+
+Si bien era de esperar que no funcionase al primer intento, la corrección de errores llevó tan solo unas horas, que incluyeron la inoportuna necesidad de implementar las _quirks_, inicialmente no previstas, pero que permiten a las “ROMs” que siguen la especificación de forma laxa funcionar en CHIPEIT.
+
+Esto significa que incluso con problemas e imprevistos, el mayor riesgo percibido (el de desviarse demasiado del correcto diseño) se superó con rapidez precisamente porque se redujo el margen de errores potenciales.
