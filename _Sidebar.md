@@ -1,7 +1,7 @@
 # Index
 
 * [**Home**](https://github.com/SergioLuis/CHIPEIT/wiki)
-* [**CHIPEIT** | Un emulador de CHIP 8 para Android](https://github.com/SergioLuis/CHIPEIT/wiki/CHIPEIT-%7C-Un-emulador-de-CHIP-8-para-Android)
+* [**CHIPEIT** | Un emulador de CHIP‐8 para Android](https://github.com/SergioLuis/CHIPEIT/wiki/CHIPEIT-%7C-Un-emulador-de-CHIP‐8-para-Android)
     * [Participantes](https://github.com/SergioLuis/CHIPEIT/wiki/CHIPEIT-%7C-Un-emulador-de-CHIP-8-para-Android#participantes)
     * [Motivación](https://github.com/SergioLuis/CHIPEIT/wiki/CHIPEIT-%7C-Un-emulador-de-CHIP-8-para-Android#motivaci%C3%B3n-del-proyecto)
     * [Descripción](https://github.com/SergioLuis/CHIPEIT/wiki/CHIPEIT-%7C-Un-emulador-de-CHIP-8-para-Android#descripci%C3%B3n)
