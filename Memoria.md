@@ -109,6 +109,21 @@ Esto significa que incluso con problemas e imprevistos, el mayor riesgo percibid
 
 # Metodología de trabajo
 
+Para la planificación del proyecto se han empleado metodologías ágiles, lo que ha resultado ser un acierto dadas sus características y el tiempo disponible, porque se ha evitado desde el principio convertirlo en una “tienda de caramelos” y sobrecargar al equipo con demasiadas características, y se ha puesto el esfuerzo en hacer que lo que se implemente se pueda documentar, mantener y reutilizar.
+
+La estructura del proyecto está claramente jerarquizada, los builds corren a cargo de Gradle, y se ha empleado Travis CI para automatizar los “builds”. Esta última elección no ha resultado tan útil como se pretendía (sobre todo por fallos del servicio al lanzar las máquinas virtuales), por lo que se considera cambiar de sistema de integración continua en el futuro, pero la automatización en sí resulta imprescindible.
+
+Gracias a una versión adaptada de Git Flow, los “issues” y las tareas a repartir se convirtieron en ramas del repositorio, que luego debían integrarse mediante “pull requests”, no sin antes pasar los test unitarios en el CI, y tras una revisión de un miembro del grupo que no hubiese trabajado en la rama.
+
+Como garantía, las ramas están protegidas y no pueden mezclarse directamente, así que es obligatorio pasar por el proceso. Los resultados pueden verse en las reviews, bastante exhaustivas y extensas, y que han resultado ser una forma eficaz de cazar errores.
+
+A su vez, los diferentes componentes del software eran acompañados de suites de test escritos con ayuda del framework Mockito. El tiempo de desarrollo de los test ha sido extenso, pero ha resultado imprescindible para depurar, y a partir de cierto punto se decidió desarrollar los componentes bajo BDD (“Desarrollo Dirigido por Comportamiento”).
+
+Aunque el trabajo era distribuído entre los miembros del grupo, normalmente por parejas, el equipo entero participaba en las decisiones de cada tarea, y se fomentaba el debate sobre ciertos aspectos de diseño y del lenguaje. Esto revertía en nuevas directrices de estilo, comentarios sobre la especificación y otras cuestiones en forma de páginas de la wiki.
+Gracias a esto, se estableció un marco de trabajo común, en el que ante la duda podía consultarse como se había decidido proceder hojeando las notas que se habían tomado y publicado.
+
+Se hizo énfasis en el diseño, y no solo de la arquitectura del programa, sino también de las interfaces y la experiencia de usuario, para lo que se realizaron “mocks” y esquemas que se discutieron e iteraron empleando extensivamente las herramientas que Github proporciona en su sección de issues.
+
 # Dificultades encontradas
 
 Como ya se ha explicado, el “core” de emulación se ha efectuado “a ciegas”, sin poder comprobar el funcionamiento de cada instrucción por separado más allá de los test unitarios. Mientras que estos eran todos superados, al cargar las “_ROMs_” en el emulador resultaba que algunas no arrancaban, otras no dibujaban nada en pantalla, y las que lo hacían mostraban un comportamiento errático o no respondían al teclado.
