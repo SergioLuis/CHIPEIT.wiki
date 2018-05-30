@@ -106,3 +106,70 @@ Además, el proyecto se ha logrado gestionar de forma eficiente gracias a una f�
 Si bien era de esperar que no funcionase al primer intento, la corrección de errores llevó tan solo unas horas, que incluyeron la inoportuna necesidad de implementar las _quirks_, inicialmente no previstas, pero que permiten a las “ROMs” que siguen la especificación de forma laxa funcionar en CHIPEIT.
 
 Esto significa que incluso con problemas e imprevistos, el mayor riesgo percibido (el de desviarse demasiado del correcto diseño) se superó con rapidez precisamente porque se redujo el margen de errores potenciales.
+
+# Metodología de trabajo
+
+# Dificultades encontradas
+
+Como ya se ha explicado, el “core” de emulación se ha efectuado “a ciegas”, sin poder comprobar el funcionamiento de cada instrucción por separado más allá de los test unitarios. Mientras que estos eran todos superados, al cargar las “_ROMs_” en el emulador resultaba que algunas no arrancaban, otras no dibujaban nada en pantalla, y las que lo hacían mostraban un comportamiento errático o no respondían al teclado.
+
+Depurar un emulador tiene una dificultad característica y es que los síntomas aparecen al ejecutar otro código, escrito en ensamblador, hace años y cuya documentación puede ser difícil de localizar o inexistente.
+
+La solución pasa por una combinación de realizar “logging” de las instrucciones para depurar la ejecución paso a paso, ralentizar la frecuencia del reloj y desensamblar la “_ROM_” original.
+
+Lo primero genera una enorme cantidad de líneas de “log”, ya que el emulador está pensado para ejecutarse a muchos ciclos por segundo y debe acotarse de alguna forma, lo segundo permite visualizar mejor algunos comportamientos que divergen del correcto funcionamiento, y lo tercero indica cual es el comportamiento correcto y da pistas sobre cuál puede ser el error.
+
+Finalmente y gracias a un exhaustivo trabajo de observación y revisión del código, se encontraron dos pequeños errores que causaban los comportamientos erráticos.
+
+Por un lado, la operación “`call`” no incrementaba correctamente el contador de programa, produciendo un bucle de llamadas a sí misma. Por otro lado, en la operación “`drw`”, encargada de dibujar los _Sprites_, estaba realizando una comprobación `OR` en la que uno de los argumentos era el resultado de ejecución de otro método, el segundo, por lo que, en caso de cumplirse la condición en el primer argumento, la evaluación no comprobaba el valor del segundo y ese método no se ejecutaba.
+
+## Quirks del procesador
+
+Además de los pequeños fallos comentados, resulta que hay _ROMs_ que no se ajustan a la especificación de CHIP-8. En concreto, existen dos peculiaridades, que pueden darse de forma simultánea.
+* Load/Store: Con este _quirk_ deshabilitado, el registro `I` avanza tantas direcciones como se hayan leído/escrito.
+* Shift: Con este _quirk_ habilitado, las operaciones a nivel de bit se hacen `[x <- x]`, si está deshabilitado se hacen `[x <- y]`
+
+## Imprecisiones de la especificación
+
+La documentación seguida para la implementación del set de instrucciones del emulador incurre en algunas imprecisiones.
+
+Es el caso de las instrucciones de desplazamiento de bits. Como ejemplo, el siguiente extracto de la documentación:
+
+![Set Vx = Vx SHT 1.](https://vota.keto.es/chipeit/imprecision.jpeg)
+Como puede observarse, la operación recibe `Vx` y `Vy`, sin embargo, no utiliza la variable `Vy`. Eso es porque una de las referencias a `Vx` es incorrecta, se trata en realidad de `Vy`. Implementando “a ciegas”, es difícil de adivinar en cuál de las dos está la errata.
+
+# Trabajo futuro
+
+Ahora que la funcionalidad principal ha sido terminada, las características de la lista de “deseables” que faltan en el cliente pueden ser implementadas. Estas incluyen:
+
+* Gestión de ROMs en la biblioteca de juegos.
+* Importar ROMs sobre la marcha.
+* Mejor integración con el sistema y el ciclo de vida de Android.
+* Guardado de capturas de pantalla.
+* Archivo de partidas guardadas.
+* Iluminación del teclado para identificar los controles.
+* Mejora de la interfaz de usuario.
+* Añadir sonido a las escenas de juego.
+
+Antes de proseguir con características más complejas, está previsto dedicar tiempo a mejorar aún más los test y prevenir riesgos que hasta ahora han sido mantenidos a raya, pero con los que hay que lidiar si la base de código se expande.
+También con propósitos de depuración y aprendizaje, se considera incluir en el propio emulador un módulo de depuración y desensamblado, ya que de haber contado con uno integrado muchos de los inconvenientes del “logging” masivo y de la dificultad de hacer corresponder la copia en memoria con las operaciones contenidas en la _ROM_ se hubiesen eliminado.
+
+Por otra parte, aún no se han cerrado todos los “issues”. Destaca la documentación de las APIs con ayuda de KDoc, que aunque estaba prevista en una etapa temprana, inicialmente se planteó en una extensión limitada de código y al final se ha postergado para realizarse con un enfoque más ambicioso y completo. Ahora este punto se ha convertido en prioritario y completará lo que ya se empezó con la wiki.
+
+Cuando se pulan los desperfectos, se actualice la documentación y se termine con la lista de deseables, se pretende implementar el juego de operaciones extendido de Super CHIP.
+
+Al estar el proyecto público en Github se pretende abrir su desarrollo a la comunidad en beneficio de esta y del propio CHIPEIT. Se estudiarán otras maneras de dar a conocer al proyecto y mantenerlo relevante.
+
+# Referencias
+
+### CHIP-8
+* [https://en.wikipedia.org/wiki/CHIP-8](https://en.wikipedia.org/wiki/CHIP-8)
+* [http://www.cs.columbia.edu/~sedwards/classes/2016/4840-spring/designs/Chip8.pdf](http://www.cs.columbia.edu/~sedwards/classes/2016/4840-spring/designs/Chip8.pdf)
+* [http://devernay.free.fr/hacks/chip8/C8TECH10.HTM](http://devernay.free.fr/hacks/chip8/C8TECH10.HTM)
+
+### Teclado en COSMAC VIP
+* [http://laurencescotford.co.uk/?p=347](http://laurencescotford.co.uk/?p=347)
+
+### Kotlin
+* [https://en.wikipedia.org/wiki/Kotlin_(programming_language)](https://en.wikipedia.org/wiki/Kotlin_(programming_language))
+* [https://kotlinlang.org/docs/reference/comparison-to-java.html](https://kotlinlang.org/docs/reference/comparison-to-java.html)
